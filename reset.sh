@@ -1,0 +1,1 @@
+rm -rf .mvn input output src target
