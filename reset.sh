@@ -1,2 +1,2 @@
-rm -rf .mvn input output src target .gitattributes .gitignore HELP.md mvnw mvnw.cmd pom.xml
+rm -rf .mvn input output src target .gitattributes .gitignore HELP.md README.md mvnw mvnw.cmd pom.xml
 spring init --dependencies=batch,hsql,cloud-task  --java-version=21 --build=maven --group=com.schwab --artifactId=CUSTR001 --name=CUSTR001 --extract .
